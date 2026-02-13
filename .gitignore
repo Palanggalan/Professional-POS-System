@@ -1,0 +1,30 @@
+# Android
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+*.jks
+*.keystore
+
+# React Native
+POS-React-Native/node_modules/
+POS-React-Native/.expo/
+POS-React-Native/dist/
+POS-React-Native/web-build/
+POS-React-Native/expo-env.d.ts
+POS-React-Native/.metro-health-check*
+POS-React-Native/npm-debug.*
+POS-React-Native/yarn-debug.*
+POS-React-Native/yarn-error.*
+POS-React-Native/*.tsbuildinfo
+POS-React-Native/ios/
+POS-React-Native/android/
+
+# VS Code / IDE
+.vscode/
+.idea/
+*.swp
+*.swo

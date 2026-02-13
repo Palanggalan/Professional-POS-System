@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Deep Blue / Teal theme for Professional Retail Look -->
+    <color name="primary_color">#005b96</color>
+    <color name="primary_variant">#03396c</color>
+    <color name="secondary_color">#6497b1</color>
+    <color name="accent_color">#b3cde0</color>
+    
+    <color name="background_color">#f5f5f5</color>
+    <color name="surface_color">#ffffff</color>
+    
+    <color name="error_red">#B00020</color>
+    <color name="success_green">#4CAF50</color>
+</resources>

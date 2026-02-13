@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Retail POS</string>
+    <string name="action_settings">Settings</string>
+    <!-- Auth -->
+    <string name="login_title">Admin Login</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login_button">Login</string>
+    <string name="invalid_credentials">Invalid username or password</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="menu_pos">Point of Sale</string>
+    <string name="menu_products">Product Management</string>
+    <string name="menu_price_check">Price Checker</string>
+    <string name="menu_history">Transaction History</string>
+    <string name="menu_logout">Logout</string>
+    
+    <!-- Products -->
+    <string name="products_title">Products</string>
+    <string name="add_product">Add Product</string>
+    <string name="scan_barcode">Scan Barcode</string>
+    <string name="product_name">Product Name</string>
+    <string name="product_price">Price</string>
+    <string name="product_quantity">Quantity</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    
+    <!-- POS -->
+    <string name="pos_title">Checkout</string>
+    <string name="total_label">Total: </string>
+    <string name="checkout">Checkout</string>
+    <string name="payment_amount">Payment Amount</string>
+    <string name="calculate_change">Calculate Change</string>
+    <string name="change_label">Change: </string>
+    <string name="complete_sale">Complete Sale</string>
+    <string name="insufficient_stock">Insufficient Stock!</string>
+    
+    <!-- Price Checker -->
+    <string name="price_checker_title">Price Checker</string>
+    <string name="scan_to_check">Scan item to check price</string>
+    <string name="item_not_found">Item not found</string>
+    <!-- History -->
+    <string name="history_title">History</string>
+    <string name="no_history">No transactions found</string>
+</resources>

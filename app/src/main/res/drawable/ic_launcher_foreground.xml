@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#005b96"
+        android:pathData="M12,2A10,10 0 1,0 22,12A10,10 0 0,0 12,2Z" />
+        
+    <!-- Scanner/POS Icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M4,6h16v2h-16z M4,10h2v8h-2z M8,10h2v8h-2z M12,10h1v8h-1z M15,10h2v8h-2z M19,10h1v8h-1z M4,20h16v1h-16z" />
+</vector>
